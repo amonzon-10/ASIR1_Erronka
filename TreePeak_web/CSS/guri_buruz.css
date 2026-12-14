@@ -1,0 +1,94 @@
+/* Kolore-paleta eta aldagaiak */
+:root {
+    --color-fondo-pag: #FAF9F6;
+    --color-fondo-nav: #FFFFFF;
+    --color-texto: #111111;
+    --color-texto-hover: #FFFFFF;
+    --color-fondo-hover: #333333;
+    --color-borde: #E8E7E2;
+    --color-sombra: #00000026; 
+}
+
+/* Eduki nagusiaren diseinua */
+main {
+    --kolore-nagusia: var(--color-fondo-hover);
+    --kolore-testua: var(--color-texto);
+
+    box-sizing: border-box;
+    width: min(1100px, calc(100% - 2rem));
+    margin: 2rem auto;
+    padding: clamp(1.25rem, 4vw, 3rem);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 3rem);
+    color: var(--kolore-testua);
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, var(--color-fondo-pag), var(--color-fondo-nav));
+    border: 1px solid var(--color-borde);
+    border-radius: 24px;
+    box-shadow: 0 16px 40px var(--color-sombra);
+}
+
+/* Testu eta edukien banaketa */
+.kutxa_osoa {
+    flex: 1 1 40%;
+    min-width: 0;
+}
+
+.edukia {
+    flex: 1 1 60%;
+    min-width: 0;
+    display: flex;
+    flex-direction: row;
+}
+
+/* Bideo-txartelaren estiloak eta efektua */
+.bideo {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0.65rem;
+    display: flex;
+    justify-content: center;
+    background: var(--color-fondo-nav);
+    border: 1px solid var(--color-borde);
+    border-radius: 18px;
+    box-shadow: 0 10px 24px var(--color-sombra);
+    transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.bideo:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px var(--color-sombra);
+}
+
+.bideo video {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/* Bertsio erantzunkorra (Responsive) */
+@media (max-width: 700px) {
+    main {
+        flex-direction: column;
+        align-items: stretch;
+        margin: 1rem auto;
+    }
+
+    .textua,
+    .edukia {
+        flex-basis: auto;
+        width: 100%;
+    }
+}
+
+/* Mugimendu murriztuko lehentasunak */
+@media (prefers-reduced-motion: reduce) {
+    .bideo {
+        transition: none;
+    }
+}

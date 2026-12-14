@@ -1,0 +1,152 @@
+/* Kolore-paleta eta aldagaiak */
+:root {
+    --color-fondo-pag: #FAF9F6;
+    --color-fondo-nav: #FFFFFF;
+    --color-texto: #111111;
+    --color-texto-hover: #FFFFFF;
+    --color-fondo-hover: #333333;
+    --color-borde: #E8E7E2; 
+    --color-sombra: #00000026;
+}
+
+/* Gorputzaren estilo orokorrak */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: var(--color-fondo-pag);
+}
+
+/* Berrezarpena (Reset) */
+h1, p {
+    margin: 0;
+    border: none;
+}
+
+/* Goiburua eta nabigazio-barra */
+header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+header nav{
+    width: 100%;
+    height: fit-content;
+    background-color: var(--color-borde);
+    padding: 8px 0;
+    border: none;
+    border-bottom: solid var(--color-borde);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav a{
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 5px 14px;
+    border-radius: 25px;
+    transition: all 0.25s ease;
+    align-items: center;
+}
+
+nav a:hover{
+    background-color: var(--color-fondo-hover);
+    color: var(--color-texto-hover);
+}
+
+.logo3p:hover{
+    background-color: transparent;
+}
+
+/* Eduki nagusia (Main) */
+main{
+    height: fit-content;
+    width: 100%;
+}
+
+/* Oinburua (Footer) */
+footer{
+    width: 100%;
+    height: fit-content;
+    background-color: var(--color-borde);
+    padding: 8px 0;
+    border: none;
+    border-bottom: solid var(--color-borde);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    text-align: center;
+}
+
+footer ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+footer li{
+    margin-bottom: 7px;
+}
+
+footer li a{
+    color: var(--color-texto);
+}
+
+footer li a:hover{
+    cursor: pointer;
+    color: var(--color-fondo-hover);
+    text-shadow: 0 7px 12px var(--color-sombra);
+}
+
+/* Logotipoaren estiloak */
+.bloque_logo{
+    height: fit-content;
+    width: fit-content;
+}
+
+.logo{
+    height: 200px;
+}
+
+/* Bertsio erantzunkorra (Responsive) */
+@media(width < 768px){
+    nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    nav li{
+        margin: 20px;
+    }
+
+    footer{
+        width: 100%;
+        height: fit-content;
+        background-color: var(--color-borde);
+        padding: 8px 0;
+        border: none;
+        border-bottom: solid var(--color-borde);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+    }
+}

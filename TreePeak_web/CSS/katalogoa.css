@@ -1,0 +1,102 @@
+/* Kolore-paleta eta aldagaiak */
+:root {
+    --color-fondo-pag: #FAF9F6;
+    --color-fondo-nav: #FFFFFF;
+    --color-texto: #111111;
+    --color-texto-hover: #FFFFFF;
+    --color-fondo-hover: #333333;
+    --color-borde: #E8E7E2; 
+    --color-sombra: #00000026;
+}
+
+/* Katalogoaren edukiontzi nagusia */
+.katalogoa{
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+/* Produktuen zerrenda eta sarea */
+.produktuak{
+    height: fit-content;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    margin-bottom: 50px;
+}
+
+/* Irudien edukiontzia eta tamaina */
+.argazkia{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.argazkia img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Testua eta prezioaren antolaketa */
+.textua{
+    margin-right: 20px;
+    margin-left: 20px;
+    align-items: left;
+    display: flex;
+    flex-direction: column;
+}
+
+.textua .prezioa{
+    display: flex;
+    justify-content: right;
+}
+
+.imgProd{
+    height: 300px;
+}
+
+/* Produktu-txartela (Kutxa) */
+.kutxa{
+    border: 1px solid transparent;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 250px;
+    box-shadow: 0 4px 12px var(--color-sombra);
+    position: relative;
+    margin: 30px;
+}
+
+/* Ekintza-botoia (Botoi ezkutatua) */
+.kutxa .btn{
+    visibility: hidden;
+    background-color: var(--color-fondo-hover);
+    color: var(--color-texto-hover);
+    height: 30px;
+    width: 100px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-color: transparent;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Interakzio-efektuak (Hover) */
+.kutxa:hover .argazkia, .kutxa:hover .textua{
+    filter:blur(9px);
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.kutxa:hover .btn{
+    visibility: visible;
+}

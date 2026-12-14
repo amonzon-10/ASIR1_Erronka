@@ -1,0 +1,188 @@
+/* Kolore-paleta eta aldagaiak */
+:root {
+    --color-fondo-pag: #FAF9F6;
+    --color-fondo-nav: #FFFFFF;
+    --color-texto: #111111;
+    --color-texto-hover: #FFFFFF;
+    --color-fondo-hover: #333333;
+    --color-borde: #E8E7E2;
+    --color-sombra: #00000026; 
+}
+
+/* Edukiontzi nagusia */
+.kontaktua-main {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 64px 24px;
+}
+
+/* Sarrerako testua eta titulua */
+.kontaktua-sarrera {
+    max-width: 760px;
+    margin: 0 auto 44px;
+    text-align: center;
+}
+
+.kontaktua-sarrera h1 {
+    margin: 0 0 14px;
+    font-size: 32px;
+    line-height: 1.2;
+}
+
+.kontaktua-sarrera p {
+    color: var(--color-fondo-hover);
+    line-height: 1.7;
+}
+
+/* Zutabeen antolaketa */
+.kontaktua-zutabeak {
+    display: flex;
+    align-items: stretch;
+    gap: 28px;
+}
+
+/* Txartelen estilo orokorrak */
+.kontaktua-datuak,
+.kontaktua-formularioa,
+.ordutegia {
+    box-sizing: border-box;
+    padding: 28px;
+    border: 1px solid var(--color-borde);
+    background: var(--color-fondo-nav);
+}
+
+.kontaktua-datuak {
+    flex: 0 0 36%;
+    border-radius: 10px;
+}
+
+.kontaktua-formularioa {
+    flex: 1;
+    min-width: 0;
+    border-radius: 10px;
+}
+
+.kontaktua-datuak h2,
+.kontaktua-formularioa h2,
+.ordutegia h2 {
+    margin: 0 0 22px;
+    font-size: 22px;
+}
+
+.kontaktua-datuak p {
+    margin: 0 0 20px;
+    line-height: 1.6;
+}
+
+.kontaktua-datuak p:last-child {
+    margin-bottom: 0;
+}
+
+.kontaktua-datuak a {
+    color: var(--color-texto);
+}
+
+/* Formularioaren diseinua */
+.kontaktua-formularioa form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.kontaktua-formularioa label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.kontaktua-formularioa input,
+.kontaktua-formularioa textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-fondo-hover);
+    border-radius: 2px;
+    background: var(--color-fondo-nav);
+    color: var(--color-texto);
+    font: inherit;
+}
+
+.kontaktua-formularioa input:focus,
+.kontaktua-formularioa textarea:focus {
+    border-color: var(--color-fondo-hover);
+    outline: 2px solid var(--color-borde);
+}
+
+.kontaktua-formularioa textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.kontaktua-formularioa button {
+    justify-self: start;
+    padding: 13px 20px;
+    border: 1px solid var(--color-fondo-hover);
+    background: var(--color-fondo-hover);
+    color: var(--color-texto-hover);
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.kontaktua-formularioa button:hover,
+.kontaktua-formularioa button:focus-visible {
+    background: var(--color-fondo-hover);
+}
+
+/* Ordutegiaren atala */
+.ordutegia {
+    margin-top: 28px;
+}
+
+.ordutegia p {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin: 0;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--color-borde);
+    line-height: 1.5;
+}
+
+.ordutegia p:last-child {
+    border-bottom: 0;
+}
+
+/* Bertsio erantzunkorra (Responsive) */
+@media (max-width: 700px) {
+    .kontaktua-main {
+        padding: 40px 18px;
+    }
+
+    .kontaktua-zutabeak {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .kontaktua-datuak {
+        flex-basis: auto;
+    }
+
+    .kontaktua-datuak,
+    .kontaktua-formularioa,
+    .ordutegia {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 420px) {
+    .kontaktua-sarrera h1 {
+        font-size: 27px;
+    }
+
+    .ordutegia p {
+        flex-direction: column;
+        gap: 4px;
+    }
+}
