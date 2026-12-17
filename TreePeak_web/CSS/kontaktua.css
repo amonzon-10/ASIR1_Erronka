@@ -112,7 +112,8 @@
 }
 
 .kontaktua-formularioa input,
-.kontaktua-formularioa textarea {
+.kontaktua-formularioa textarea,
+.kontaktua-formularioa select {
     box-sizing: border-box;
     width: 100%;
     padding: 12px;
