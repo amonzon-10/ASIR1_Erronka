@@ -47,7 +47,7 @@
 /* Zutabeen antolaketa */
 .kontaktua-zutabeak {
     display: grid;
-    grid-template-columns: auto auto;
+    grid-template-columns: 1fr 1fr;
     grid-template-areas: 'datuak formularioa';
     grid-template-rows: 1fr;
     justify-content: center;
@@ -152,6 +152,8 @@
 
 /* Ordutegiaren atala */
 .ordutegia {
+    justify-self: center;
+    width: 100%;
     margin-top: 28px;
     grid-area: ordutegia;
 }
@@ -179,6 +181,7 @@
 
     .kontaktua-zutabeak {
         display: grid;
+        grid-template-columns: 1fr;
         grid-template-areas: 'datuak' 'formularioa';
         place-items: center;
         gap: 18px;
