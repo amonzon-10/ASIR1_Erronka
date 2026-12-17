@@ -137,6 +137,10 @@ footer li a:hover{
     nav li{
         margin: 20px;
     }
+    
+    .sareak, .menua{
+        text-align: center;
+    }
 
     footer{
         width: 100%;
