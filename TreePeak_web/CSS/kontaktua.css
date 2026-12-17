@@ -38,7 +38,9 @@
 
 /* Zutabeen antolaketa */
 .kontaktua-zutabeak {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: 1fr;
     align-items: stretch;
     gap: 28px;
 }
@@ -50,16 +52,17 @@
     box-sizing: border-box;
     padding: 28px;
     border: 1px solid var(--color-borde);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--color-sombra);
     background: var(--color-fondo-nav);
 }
 
 .kontaktua-datuak {
-    flex: 0 0 36%;
     border-radius: 10px;
 }
 
 .kontaktua-formularioa {
-    flex: 1;
     min-width: 0;
     border-radius: 10px;
 }
@@ -86,8 +89,8 @@
 
 /* Formularioaren diseinua */
 .kontaktua-formularioa form {
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: 16px;
 }
 
@@ -141,7 +144,8 @@
 }
 
 .ordutegia p {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto auto;
     justify-content: space-between;
     gap: 16px;
     margin: 0;
@@ -161,12 +165,9 @@
     }
 
     .kontaktua-zutabeak {
-        flex-direction: column;
+        display: grid;
+        grid-template-columns: 1fr;
         gap: 18px;
-    }
-
-    .kontaktua-datuak {
-        flex-basis: auto;
     }
 
     .kontaktua-datuak,
@@ -182,7 +183,8 @@
     }
 
     .ordutegia p {
-        flex-direction: column;
+        display: grid;
+        grid-template-columns: 1fr;
         gap: 4px;
     }
 }

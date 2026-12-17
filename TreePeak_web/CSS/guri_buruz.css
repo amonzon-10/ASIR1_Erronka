@@ -1,4 +1,4 @@
-/* Kolore-paleta eta aldagaiak */
+/* Kolore-paleta eta aldagaiak 
 :root {
     --color-fondo-pag: #FAF9F6;
     --color-fondo-nav: #FFFFFF;
@@ -8,6 +8,7 @@
     --color-borde: #E8E7E2;
     --color-sombra: #00000026; 
 }
+*/
 
 /* Eduki nagusiaren diseinua */
 main {
@@ -18,8 +19,8 @@ main {
     width: min(1100px, calc(100% - 2rem));
     margin: 2rem auto;
     padding: clamp(1.25rem, 4vw, 3rem);
-    display: flex;
-    flex-direction: row;
+    display: grid;
+    grid-template-columns: 1fr;
     align-items: center;
     gap: clamp(1.5rem, 4vw, 3rem);
     color: var(--kolore-testua);
@@ -32,15 +33,13 @@ main {
 
 /* Testu eta edukien banaketa */
 .kutxa_osoa {
-    flex: 1 1 40%;
-    min-width: 0;
+    display: grid;
+    grid-template-columns: 1fr;
 }
 
-.edukia {
-    flex: 1 1 60%;
-    min-width: 0;
-    display: flex;
-    flex-direction: row;
+.textua{
+    display: grid;
+    grid-template-columns: 1fr;
 }
 
 /* Bideo-txartelaren estiloak eta efektua */
@@ -50,7 +49,6 @@ main {
     min-width: 0;
     margin: 0;
     padding: 0.65rem;
-    display: flex;
     justify-content: center;
     background: var(--color-fondo-nav);
     border: 1px solid var(--color-borde);
@@ -74,7 +72,6 @@ main {
 /* Bertsio erantzunkorra (Responsive) */
 @media (max-width: 700px) {
     main {
-        flex-direction: column;
         align-items: stretch;
         margin: 1rem auto;
     }

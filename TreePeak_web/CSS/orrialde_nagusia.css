@@ -1,4 +1,4 @@
-/* Kolore-paleta eta aldagaiak */
+/* Kolore-paleta eta aldagaiak
 :root {
     --color-fondo-pag: #FAF9F6;
     --color-fondo-nav: #FFFFFF;
@@ -8,31 +8,36 @@
     --color-borde: #E8E7E2; 
     --color-sombra: #00000026;
 }
+*/
+
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 40px;
+}
 
 /* Banner-a eta irudi nagusia */
 .bloque_img{
     margin: 0;
-    width: auto;
-    height: auto;
-    display: flex;
-    justify-content: center;
+    display: grid;
+    place-items: center;
 }
 
 /* Eduki nagusia eta produktu berriak */
 .produktuBerriak{
     height: fit-content;
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+    place-items: center;
 }
 
 .produktuak{
     height: fit-content;
     width: 100%;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(4,250px);
+    gap: 30px;
     justify-content: space-around;
     margin-top: 20px;
     margin-bottom: 50px;
@@ -40,21 +45,21 @@
 
 /* Txartelen diseinua eta elementuak */
 .argazkia, .textua{
-    display: flex;
+    display: grid;
     justify-content: center;
 }
 
 .textua{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
     margin-right: 20px;
     margin-left: 20px;
-    align-items: left;
-    display: flex;
-    flex-direction: column;
 }
 
 .textua .prezioa{
-    display: flex;
-    justify-content: right;
+    display: grid;
+    justify-self: end;
 }
 
 .imgProd{
@@ -64,11 +69,12 @@
 .kutxa{
     border-color: transparent;
     border-radius: 10px;
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
     justify-content: center;
-    flex-direction: column;
     width: 250px;
-    margin: 30px;
+    margin: 0;
     box-shadow: 0 4px 12px var(--color-sombra);
     position: relative;
 }
@@ -96,4 +102,17 @@
 
 .kutxa:hover .btn{
     visibility: visible;
+}
+
+/*RESPONSIVE*/
+@media (width < 1150px){
+    .produktuak{
+    grid-template-columns: repeat(2,250px);
+    }
+}
+
+@media(width < 600px) {
+    .produktuak{
+    grid-template-columns: repeat(1,250px);
+    }
 }

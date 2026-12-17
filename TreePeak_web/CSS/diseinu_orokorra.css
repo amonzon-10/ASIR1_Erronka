@@ -7,10 +7,15 @@
     --color-fondo-hover: #333333;
     --color-borde: #E8E7E2; 
     --color-sombra: #00000026;
-}
+} 
 
 /* Gorputzaren estilo orokorrak */
 body {
+    display: grid;
+    min-height: 100vh;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas: 'header' 'main' 'footer';
     margin: 0;
     font-family: 'Segoe UI', Arial, sans-serif;
     background-color: var(--color-fondo-pag);
@@ -24,8 +29,9 @@ h1, p {
 
 /* Goiburua eta nabigazio-barra */
 header{
-    display: flex;
-    flex-direction: row;
+    grid-area: header;
+    display: grid;
+    grid-template-columns: 1fr;
     align-items: center;
 }
 
@@ -42,11 +48,9 @@ nav ul {
     list-style-type: none;
     margin: 0;
     padding: 0;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-    justify-content: space-around;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    place-items: center;
 }
 
 nav a{
@@ -71,22 +75,23 @@ nav a:hover{
 
 /* Eduki nagusia (Main) */
 main{
+    grid-area: main;
     height: fit-content;
     width: 100%;
 }
 
 /* Oinburua (Footer) */
 footer{
+    grid-area: footer;
     width: 100%;
     height: fit-content;
     background-color: var(--color-borde);
     padding: 8px 0;
     border: none;
     border-bottom: solid var(--color-borde);
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    place-items: center;
 }
 
 footer ul {
@@ -111,10 +116,6 @@ footer li a:hover{
 }
 
 /* Logotipoaren estiloak */
-.bloque_logo{
-    height: fit-content;
-    width: fit-content;
-}
 
 .logo{
     height: 200px;

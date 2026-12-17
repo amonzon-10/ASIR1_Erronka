@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .katalogoa{
+    display: grid;
+    grid-template-columns: 1fr;
+    padding-top: 40px;
+    row-gap: 20px;
+    place-items: center;
+}
+
+/* Produktuen zerrenda eta sarea */
+.produktuak{
+    height: fit-content;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(4,250px);
+    gap: 30px;
+    justify-content: space-around;
+    margin-top: 20px;
+    margin-bottom: 50px;
+}
+
+/* Irudien edukiontzia eta tamaina */
+.argazkia{
+    border: 1px solid black;
+    place-content: center;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.argazkia img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Testua eta prezioaren antolaketa */
+.textua{
+    border: 1px solid black;
+    display: grid;
+    
+    margin-right: 20px;
+    margin-left: 20px;
+}
+
+.textua .prezioa{
+    border: 1px solid black;
+    justify-content: right;
+}
+
+.imgProd{
+    height: 300px;
+}
+
+/* Produktu-txartela (Kutxa) */
+.kutxa{
+    border: 1px solid black;
+    border-radius: 10px;
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 250px;
+    box-shadow: 0 4px 12px var(--color-sombra);
+    position: relative;
+    margin: 0;
+}
+
+/* Ekintza-botoia (Botoi ezkutatua) */
+.kutxa .btn{
+    visibility: hidden;
+    background-color: var(--color-fondo-hover);
+    color: var(--color-texto-hover);
+    height: 30px;
+    width: 100px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border-color: transparent;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.kutxa:hover .argazkia, .kutxa:hover .textua{
+    filter:blur(9px);
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.kutxa:hover .btn{
+    visibility: visible;
+}
+
+    </style>
+</head>
+<body>
+    <section class="produktuak">
+                <div class="kutxa">
+                    <div class="argazkia">
+                        <img class="imgProd" src="../img/kamisetazuria-Photoroom.png" alt="produktuArgazkia">
+                    </div>
+                    <div class="textua">
+                        <h3>Kamiseta 3P zuria</h3>
+                        <p>Kotoizko kamiseta zuria 3P-ko logoarekin</p>
+                        <h2 class="prezioa">20€</h2>
+                    </div>
+                    <button class="btn">Erosi</button>
+                </div>
+                <div class="kutxa">
+                    <div class="argazkia">
+                        <img class="imgProd" src="../img/bisera-Photoroom.png" alt="produktuArgazkia">
+                    </div>
+                    <div class="textua">
+                        <h3>3P Bisera Berdea</h3>
+                        <p>3P-kologo brodatua, bisera kurbatua eta atzeko itxitera doigarria dituen gorra berdea.</p>
+                        <h2 class="prezioa">25€</h2>
+                    </div>
+                    <button class="btn">Erosi</button>
+                </div>
+                <div class="kutxa">
+                    <div class="argazkia">
+                        <h2 class="imgProd">argazkia</h2>
+                    </div>
+                    <div class="textua">
+                        <h3>3P Erlojua</h3>
+                        <p>Esfera urdin garbia, altzairu herdoilgaitzezko kutxa eta eskumutrurra dituen kuartzozko erloju dotorea.</p>
+                        <h2 class="prezioa">230€</h2>
+                    </div>
+                    <button class="btn">Erosi</button>
+                </div>
+                <div class="kutxa">
+                    <div class="argazkia">
+                        <img class="imgProd" src="../img/jaka-Photoroom.png" alt="produktuArgazkia">
+                    </div>
+                    <div class="textua">
+                        <h3>Jaka 3P Berdea</h3>
+                        <p>Kremailera eta lepo altua dituen jaka arina, tarteko garaietarako.</p>
+                        <h2 class="prezioa">50€</h2>
+                    </div>
+                    <button class="btn">Erosi</button>
+                </div>
+            </section>
+</body>
+</html>
