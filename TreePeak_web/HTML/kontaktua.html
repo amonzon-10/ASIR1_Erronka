@@ -48,19 +48,26 @@
                 <form action="#" method="post">
                     <div>
                         <label for="izena">Izena</label>
-                        <input type="text" id="izena" name="izena" autocomplete="name" required>
+                        <input type="text" id="izena" name="izena" placeholder="Idatzi hemen zure izena" required>
                     </div>
                     <div>
                         <label for="emaila">Emaila</label>
-                        <input type="email" id="emaila" name="emaila" autocomplete="email" required>
+                        <input type="email" id="emaila" name="emaila" placeholder="adibide@adibide.eus" required>
                     </div>
                     <div>
                         <label for="gaia">Gaia</label>
-                        <input type="text" id="gaia" name="gaia" required>
+                        <select id="gaia" name="gaia" required>
+                            <option value="1">Aldaketak eta itzulketak</option>
+                            <option value="2">Produktuei eta tailuei buruzko kontsulta</option>
+                            <option value="3">Eskaerei eta bidalketei buruzko zalantzak</option>
+                            <option value="4">Dendaren kokapena eta ordutegia</option>
+                            <option value="5">Iritzia edo sujerentzia</option>
+                            <option value="6">Beste bat</option>
+                        </select>
                     </div>
                     <div>
                         <label for="mezua">Mezua</label>
-                        <textarea id="mezua" name="mezua" required></textarea>
+                        <textarea id="mezua" name="mezua" placeholder="Idatzi hemen zure mesua" required></textarea>
                     </div>
                     <button type="submit">BIDALI MEZUA</button>
                 </form>
