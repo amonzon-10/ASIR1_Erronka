@@ -16,6 +16,13 @@
     max-width: 1100px;
     margin: 0 auto;
     padding: 64px 24px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+        'sarrera'
+        'zutabea'
+        'ordutegia'
+    ;
 }
 
 /* Sarrerako testua eta titulua */
@@ -23,6 +30,7 @@
     max-width: 760px;
     margin: 0 auto 44px;
     text-align: center;
+    grid-area: sarrera;
 }
 
 .kontaktua-sarrera h1 {
@@ -40,9 +48,11 @@
 .kontaktua-zutabeak {
     display: grid;
     grid-template-columns: auto auto;
+    grid-template-areas: 'datuak formularioa';
     grid-template-rows: 1fr;
-    align-items: stretch;
+    justify-content: center;
     gap: 28px;
+    grid-area: zutabea;
 }
 
 /* Txartelen estilo orokorrak */
@@ -60,11 +70,13 @@
 
 .kontaktua-datuak {
     border-radius: 10px;
+    grid-area: datuak;
 }
 
 .kontaktua-formularioa {
     min-width: 0;
     border-radius: 10px;
+    grid-area: formularioa;
 }
 
 .kontaktua-datuak h2,
@@ -141,6 +153,7 @@
 /* Ordutegiaren atala */
 .ordutegia {
     margin-top: 28px;
+    grid-area: ordutegia;
 }
 
 .ordutegia p {
@@ -166,14 +179,16 @@
 
     .kontaktua-zutabeak {
         display: grid;
-        grid-template-columns: 1fr;
+        grid-template-areas: 'datuak' 'formularioa';
+        place-items: center;
         gap: 18px;
     }
 
     .kontaktua-datuak,
     .kontaktua-formularioa,
     .ordutegia {
-        padding: 22px;
+        width: 80vw;
+        place-items: center;
     }
 }
 
