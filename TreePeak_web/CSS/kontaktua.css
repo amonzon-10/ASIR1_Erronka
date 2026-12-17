@@ -58,6 +58,7 @@
 /* Txartelen estilo orokorrak */
 .kontaktua-datuak,
 .kontaktua-formularioa,
+fieldset,
 .ordutegia {
     box-sizing: border-box;
     padding: 28px;
@@ -71,6 +72,9 @@
 .kontaktua-datuak {
     border-radius: 10px;
     grid-area: datuak;
+    display: grid;
+    grid-template-columns: auto;
+    place-content: center;
 }
 
 .kontaktua-formularioa {
@@ -87,8 +91,10 @@
 }
 
 .kontaktua-datuak p {
-    margin: 0 0 20px;
+    margin-top: 20px;
+    margin-left: 10px;
     line-height: 1.6;
+
 }
 
 .kontaktua-datuak p:last-child {
@@ -146,9 +152,18 @@
     transition: background-color 0.2s;
 }
 
+legend{
+    padding: 3px 10px;
+    border: 1px solid var(--color-fondo-hover);
+    background: var(--color-fondo-hover);
+    color: var(--color-texto-hover);
+    font: inherit;
+    border-radius: 10px;
+}
+
 .kontaktua-formularioa button:hover,
 .kontaktua-formularioa button:focus-visible {
-    background: var(--color-fondo-hover);
+    background-color: var(--color-fondo-hover);
 }
 
 /* Ordutegiaren atala */
